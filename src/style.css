@@ -312,6 +312,10 @@ main > section > * { max-width: 1180px; margin-left: auto; margin-right: auto; }
 .lb-nav span { font: 600 14px var(--cond); letter-spacing: .1em; min-width: 44px; text-align: center; color: var(--cream-dim); }
 .lb-nav button { font: 600 14px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; background: none; color: var(--cream); border: 1px solid rgba(233, 226, 208, .4); border-radius: 4px; min-height: 40px; padding: 0 14px; }
 .lb-nav button:hover { border-color: var(--cream); }
+.lb-nav .lb-full { font: 600 14px/40px var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--cream); border: 1px solid rgba(233, 226, 208, .4); border-radius: 4px; min-height: 40px; padding: 0 14px; text-decoration: none; }
+.lb-stage img { cursor: zoom-in; }
+.lb-stage.zoom { place-items: start; }
+.lb-stage.zoom img { max-width: none; max-height: none; width: max(100%, 1400px); cursor: zoom-out; }
 #lb-close { background: var(--cream); color: var(--night); }
 
 /* ============================ small screens ============================ */

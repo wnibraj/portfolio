@@ -28,6 +28,7 @@ function lbShow(i) {
   const a = lbList[lbAt], img = $("lb-img");
   $("lb-stage").classList.remove("tall");
   img.onload = () => $("lb-stage").classList.toggle("tall", img.naturalHeight / img.naturalWidth > 1.5 && !a.classList.contains("shot-phone") || img.naturalHeight / img.naturalWidth > 2.6);
+  $("lb-stage").classList.remove("zoom"); $("lb-full").href = a.href;
   img.src = a.href; img.alt = a.querySelector("img")?.alt || "";
   $("lb-cap").textContent = a.dataset.cap || "";
   const rec = $("lb-rec"); rec.hidden = !a.dataset.rec; rec.textContent = a.dataset.rec || "";
@@ -47,6 +48,8 @@ document.addEventListener("click", (e) => {
 $("lb-prev").onclick = () => lbShow(lbAt - 1);
 $("lb-next").onclick = () => lbShow(lbAt + 1);
 $("lb-close").onclick = () => lb.close();
+// Tap the image to see it at full width (pan by scrolling); useful for wide screens on phones.
+$("lb-img").addEventListener("click", () => $("lb-stage").classList.toggle("zoom"));
 lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
 lb.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") lbShow(lbAt - 1); if (e.key === "ArrowRight") lbShow(lbAt + 1); });
 lb.addEventListener("close", () => { $("lb-img").removeAttribute("src"); lastFocus?.focus?.(); });
