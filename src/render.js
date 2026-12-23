@@ -25,6 +25,16 @@ function shotsOf(it) {
   return list.filter((x) => x && x.image);
 }
 
+// Smaller copies made with ImageMagick sit beside each original (name-640/-1200.webp, phone shots
+// name-320.webp). Cards load those; the lightbox link still opens the full-size original.
+function srcAttrs(path, sizes) {
+  if (!/\.webp$/.test(path)) return `src="${esc(path)}"`;
+  const base = path.replace(/\.webp$/, "");
+  if (/-mobile\.webp$/.test(path)) return `src="${esc(base)}-320.webp" srcset="${esc(base)}-320.webp 320w, ${esc(path)} 780w" sizes="${sizes}"`;
+  const full = /\/recreations\//.test(path) ? 2400 : 2160;
+  return `src="${esc(base)}-640.webp" srcset="${esc(base)}-640.webp 640w, ${esc(base)}-1200.webp 1200w, ${esc(path)} ${full}w" sizes="${sizes}"`;
+}
+
 function media(it) {
   const list = shotsOf(it);
   if (!list.length && !it.mobileImage) return "";
@@ -34,10 +44,10 @@ function media(it) {
   const shot = (s, i, cls) => {
     const cap = s.caption || "";
     const alt = cap ? `${it.title}: ${cap} (${kind})` : `${it.title} (${kind}${list.length > 1 ? " " + (i + 1) : ""})`;
-    return `<a class="shot ${cls}" href="${esc(s.image)}" data-cap="${esc(cap || it.title)}"${it.recreated ? ` data-rec="${recText}"` : ""}><img src="${esc(s.image)}" alt="${esc(alt)}" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a>`;
+    return `<a class="shot ${cls}" href="${esc(s.image)}" data-cap="${esc(cap || it.title)}"${it.recreated ? ` data-rec="${recText}"` : ""}><img ${srcAttrs(s.image, cls === "shot-thumb" ? "170px" : "(max-width: 820px) 92vw, 520px")} alt="${esc(alt)}" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a>`;
   };
   const phone = it.mobileImage
-    ? `<a class="shot shot-phone" href="${esc(it.mobileImage)}" data-cap="${esc(it.title)} on a phone"><img src="${esc(it.mobileImage)}" alt="${esc(it.title)} on a phone (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Phone view on its way</span></a>`
+    ? `<a class="shot shot-phone" href="${esc(it.mobileImage)}" data-cap="${esc(it.title)} on a phone"><img ${srcAttrs(it.mobileImage, "132px")} alt="${esc(it.title)} on a phone (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Phone view on its way</span></a>`
     : "";
   const main = list.length ? shot(list[0], 0, "shot-main") : "";
   const thumbs = list.length > 1

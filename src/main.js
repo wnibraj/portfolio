@@ -10,7 +10,7 @@ const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const narrow = matchMedia("(max-width: 820px)");
 const stops = checkpoints();
 let mode = root.classList.contains("mode-ride") ? "ride" : "classic";
-let game = null, sheetIndex = -1, lastFocus = null, moved = false;
+let game = null, sheetIndex = -1, lastFocus = null, sheetOpener = null, moved = false;
 
 // ---- classic view ------------------------------------------------------------
 $("main").innerHTML = classicHTML();
@@ -42,7 +42,7 @@ document.addEventListener("click", (e) => {
   if (a.classList.contains("is-missing")) return;
   lbList = [...a.closest("figure").querySelectorAll("a.shot:not(.is-missing)")];
   lastFocus = a;
-  lb.showModal(); lbShow(lbList.indexOf(a));
+  lbShow(lbList.indexOf(a)); lb.showModal(); $("lb-close").focus();
 });
 $("lb-prev").onclick = () => lbShow(lbAt - 1);
 $("lb-next").onclick = () => lbShow(lbAt + 1);
@@ -131,7 +131,7 @@ function openSheet(i) {
   $("sheet-foot").innerHTML = last
     ? `<button type="button" class="foot-btn" data-act="again">Ride it again</button><button type="button" class="foot-btn" data-act="classic">Open the full page</button>`
     : `<button type="button" class="foot-btn foot-go" data-act="close">${i === 0 ? "Start riding" : "Ride on"}</button><p>Next: <b>${esc(next.short)}</b> ${esc(next.title)}</p>`;
-  lastFocus = document.activeElement;
+  if (!sheet.contains(document.activeElement)) sheetOpener = document.activeElement;
   sheet.hidden = false; $("veil").hidden = false;
   sheetBody.scrollTop = 0;
   requestAnimationFrame(() => { $("ride").classList.add("sheet-open"); });
@@ -153,7 +153,10 @@ function closeSheet() {
   game.setShift(0); game.release(i);
   if (mode === "ride" && !document.hidden) game.start();
   markStrip();
-  $("road").focus({ preventScroll: true });
+  // return focus to the control that opened the panel (strip, start buttons), else to the road
+  const back = sheetOpener && sheetOpener.isConnected && sheetOpener !== document.body ? sheetOpener : $("road");
+  sheetOpener = null;
+  back.focus({ preventScroll: true });
 }
 function goTo(i) {
   if (sheetIndex >= 0) { const was = sheetIndex; closeSheet(); if (was === i) return; }

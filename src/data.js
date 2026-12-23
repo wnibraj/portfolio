@@ -124,7 +124,7 @@ export const phases = [
           "Ran checks against each site and audited the ones that looked vulnerable.",
           "Patched what needed patching; where the host locked the PHP version, raised a ticket with the provider to upgrade it.",
         ],
-        outcome: "Every site checked, exposed ones patched or upgraded through the host.",
+        outcome: "Exposed sites patched, or upgraded through the host where I could not change PHP myself.",
         tags: ["Vulnerability management", "PHP", "Patching"],
       },
       {
@@ -148,7 +148,7 @@ export const phases = [
       {
         title: "Hacked WordPress platform rebuilt on clean code",
         evidence: "prod",
-        when: "Oct – Nov 2026",
+        when: "2026",
         summary:
           "An inherited WordPress platform had been compromised for months and ran pirated premium plugins.",
         steps: [
@@ -158,15 +158,15 @@ export const phases = [
           "Put a Wordfence firewall in front of WordPress, blocked config, backup and log files, stopped scripts running from uploads.",
           "Added security headers (HSTS included), closed user enumeration through REST and ?author=, turned off XML-RPC, rate-limited login and sign-up.",
         ],
-        outcome: "Live on clean code since 1 Nov 2026; user enumeration returns 404 and XML-RPC 403.",
+        outcome: "Live on clean code; user enumeration now returns 404 and XML-RPC 403.",
         tags: ["Malware clean-up", "WordPress hardening", "Wordfence", "wp-cli"],
       },
       {
         title: "Hidden web shell in a shop's hosting account",
         evidence: "prod",
-        when: "Nov 2026",
+        when: "2026",
         summary:
-          "A shared hosting account ran a live WooCommerce shop and 8 other WordPress installs. The host's scanner had caught older malware but missed an active backdoor.",
+          "A shared hosting account ran a live online shop and 8 other WordPress installs. The host's scanner had caught older malware but missed an active backdoor.",
         steps: [
           "Took a full account backup first, then removed the old malware leftovers.",
           "Found a hidden web shell triggered by a POST parameter inside a custom plugin that had arrived already infected; removed that site and kept a clean copy.",
@@ -174,7 +174,7 @@ export const phases = [
           "Deleted unused demo and test sites, removed file-manager plugins, turned off directory listing, and issued new database passwords and WordPress keys for all 9 sites.",
         ],
         outcome: "No backdoors on re-scan, and the shop kept taking orders throughout.",
-        tags: ["Web shell", "Python scanners", "Checksums", "WooCommerce"],
+        tags: ["Web shell", "Python scanners", "Checksums", "WordPress"],
       },
       {
         title: "Security code review of a live web application",
@@ -313,7 +313,7 @@ export const phases = [
         summary:
           "A microservices platform's server was gone with no backups, and its configuration sat in a private GitLab repository nobody could open in a browser.",
         steps: [
-          "Scripted a GitLab OAuth token exchange and used the Repository Files API from PowerShell to recover the 5 environment files.",
+          "Scripted a GitLab OAuth token exchange and used the Repository Files API from PowerShell to recover the 5 .env.example files.",
           "Wrote a full redeployment guide and reference sheet for the CTO.",
         ],
         tags: ["GitLab API", "OAuth", "Docker", "Documentation"],
@@ -346,7 +346,7 @@ export const phases = [
         evidence: "prod",
         when: "Live since Nov 2026",
         summary:
-          "A Bangladeshi hiring platform built on \"Don't apply, get found\": job seekers build one rich profile and verified companies search, shortlist and contact them. I rebuilt it as a custom WordPress theme and plugin, with no page builder.",
+          "A Bangladeshi hiring platform built on \"Don't apply, get found\": job seekers build one rich profile and verified companies search, shortlist and contact them. It runs on a custom WordPress theme and plugin I built.",
         steps: [
           "17-section profile builder with server-side validation; private fields such as national ID never reach recruiters.",
           "Recruiter accounts with review states, search and filters, shortlists, saved searches and contact requests; phone, email and CV unlock only after the candidate accepts.",
@@ -401,7 +401,7 @@ export const phases = [
         evidence: "prod",
         when: "Launched Nov 2026",
         summary:
-          "A live WooCommerce shop with real orders and running ads. After cleaning the hosting account, I rebuilt it on a custom theme and launched it without touching the live database.",
+          "A live WooCommerce shop with real orders and running ads. I rebuilt it on a custom theme and launched it without touching the live database.",
         steps: [
           "The launch script had check, apply and undo steps, rehearsed twice against a live snapshot.",
           "Phone-first staff dashboards for the owner and sales team: orders, call attempts, couriers, returns, stock and reports, with every route permission-checked on the server.",
