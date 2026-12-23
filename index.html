@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en-GB" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wahid Hasan Nibraj · Senior IT &amp; Cybersecurity Engineer</title>
+<meta name="description" content="Wahid Hasan Nibraj, Senior IT &amp; Cybersecurity Engineer in Chattogram, Bangladesh. Incident response, a Wazuh SIEM home lab, camera and access-control security, infrastructure recovery, and the websites and tools he builds and defends.">
+<meta name="author" content="Wahid Hasan Nibraj">
+<meta name="theme-color" content="#0d1417">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Wahid Hasan Nibraj · Senior IT &amp; Cybersecurity Engineer">
+<meta property="og:description" content="Ride through the work: incident response, a blue team lab, camera and access-control security, infrastructure recovery and builds. Or skip the ride and read it straight.">
+<meta property="og:image" content="assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A motorbike seen from above on a night road, beside the name Wahid Hasan Nibraj.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-500.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function () {
+  var d = document.documentElement, h = location.hash, m = null, mode;
+  try { m = localStorage.getItem("whn-view"); } catch (e) {}
+  var rm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (h === "#ride") mode = "ride";
+  else if (h && h.length > 1) mode = "classic";
+  else mode = m === "ride" || m === "classic" ? m : rm ? "classic" : "ride";
+  d.className = "js mode-" + mode;
+})();
+</script>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the content</a>
+
+<div id="ride" class="ride" aria-label="The ride: an interactive road through the portfolio">
+  <canvas id="road" aria-hidden="true"></canvas>
+  <div class="scrim" aria-hidden="true"></div>
+  <header class="hud-top">
+    <p class="brand" id="brand"></p>
+    <div class="hud-actions">
+      <button type="button" class="hud-btn" id="sound" aria-pressed="false">Sound off</button>
+      <button type="button" class="hud-btn hud-btn-solid" id="skip">Skip the ride</button>
+    </div>
+  </header>
+  <section class="start" id="start" aria-labelledby="start-name"></section>
+  <p class="approach" id="approach"></p>
+  <p class="hint" id="hint"></p>
+  <nav class="strip" id="strip" aria-label="Checkpoints"></nav>
+  <div class="sheet-veil" id="veil" hidden></div>
+  <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+    <header class="sheet-bar">
+      <p class="sheet-where" id="sheet-where"></p>
+      <button type="button" class="sheet-close" id="sheet-close"><span id="sheet-close-label">Ride on</span><kbd aria-hidden="true">Esc</kbd></button>
+    </header>
+    <div class="sheet-body paper" id="sheet-body" tabindex="-1"></div>
+    <footer class="sheet-foot" id="sheet-foot"></footer>
+  </aside>
+</div>
+
+<div class="classic paper">
+  <header class="site-head">
+    <a class="site-name" href="#top">Wahid Hasan Nibraj</a>
+    <nav aria-label="Page">
+      <a href="#experience">Experience</a>
+      <a href="#incidents">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button type="button" class="ride-btn" id="take-ride">Take the ride</button>
+  </header>
+  <main id="main" tabindex="-1">
+<!--prerender:start-->
+<section class="hero" aria-labelledby="hero-name">
+<div class="hero-text">
+<h1 id="hero-name">Wahid Hasan Nibraj</h1>
+<p class="hero-role">Senior IT &amp; Cybersecurity Engineer, Kings Association <span>Chattogram, Bangladesh</span></p>
+<p class="tagline">I find what broke in, close the door behind it, and write down how it happened.</p>
+<p class="intro">Cybersecurity engineer from Chattogram. I handle incidents on live websites and servers, build monitoring in my own Wazuh lab, secure camera and access-control systems, and build the websites and tools I then have to protect. Computer Science (Cyber Security) at Taylor&#39;s University, Malaysia.</p>
+<p class="hero-avail">Open to cybersecurity and SOC roles. Comfortable with 24/7 roster shifts.</p>
+<p class="hero-links"><a class="btn-link" href="https://www.linkedin.com/in/wahid-hasan-nibraj/" target="_blank" rel="noopener">LinkedIn<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a><a class="btn-link" href="https://github.com/wnibraj" target="_blank" rel="noopener">GitHub<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a><a class="btn-link" href="mailto:wnibraj@gmail.com">wnibraj@gmail.com</a></p>
+</div>
+<nav class="route" aria-label="Sections of this page">
+<svg viewBox="0 0 80 438" width="80" height="438" aria-hidden="true" focusable="false"><path class="r-bed" d="M22.0 0 C22.0 15.0 47.0 15.0 47.0 30.0 C47.0 57.0 53.4 57.0 53.4 84.0 C53.4 111.0 24.3 111.0 24.3 138.0 C24.3 165.0 36.7 165.0 36.7 192.0 C36.7 219.0 57.8 219.0 57.8 246.0 C57.8 273.0 31.8 273.0 31.8 300.0 C31.8 327.0 27.5 327.0 27.5 354.0 C27.5 381.0 56.3 381.0 56.3 408.0 C56.3 423.0 41.9 423.0 41.9 438.0"/><path class="r-dash" d="M22.0 0 C22.0 15.0 47.0 15.0 47.0 30.0 C47.0 57.0 53.4 57.0 53.4 84.0 C53.4 111.0 24.3 111.0 24.3 138.0 C24.3 165.0 36.7 165.0 36.7 192.0 C36.7 219.0 57.8 219.0 57.8 246.0 C57.8 273.0 31.8 273.0 31.8 300.0 C31.8 327.0 27.5 327.0 27.5 354.0 C27.5 381.0 56.3 381.0 56.3 408.0 C56.3 423.0 41.9 423.0 41.9 438.0"/><circle cx="47.0" cy="30" r="6" class="end"/><circle cx="53.4" cy="84" r="5" class="stop"/><circle cx="24.3" cy="138" r="5" class="stop"/><circle cx="36.7" cy="192" r="5" class="stop"/><circle cx="57.8" cy="246" r="5" class="stop"/><circle cx="31.8" cy="300" r="5" class="stop"/><circle cx="27.5" cy="354" r="5" class="stop"/><circle cx="56.3" cy="408" r="6" class="end"/></svg>
+<ol style="--row:54px;--top:30px">
+<li><a href="#experience"><span class="r-no">Start</span><span class="r-label">Experience</span></a></li>
+<li><a href="#incidents"><span class="r-no">01</span><span class="r-label">Incident Response</span></a></li><li><a href="#lab"><span class="r-no">02</span><span class="r-label">Blue Team Lab</span></a></li><li><a href="#iot"><span class="r-no">03</span><span class="r-label">Securing Things That See</span></a></li><li><a href="#infra"><span class="r-no">04</span><span class="r-label">Infrastructure &amp; Recovery</span></a></li><li><a href="#builds"><span class="r-no">05</span><span class="r-label">Builds</span></a></li><li><a href="#academic"><span class="r-no">06</span><span class="r-label">Academic Security Work</span></a></li>
+<li><a href="#contact"><span class="r-no">Finish</span><span class="r-label">Contact</span></a></li>
+</ol></nav>
+</section>
+<section class="band" aria-label="In numbers"><dl class="stats"><div><dt>9</dt><dd>month network &amp; security internship in Malaysia</dd></div><div><dt>132 GB</dt><dd>recovered from a failing RAID 1 production server</dd></div><div><dt>6</dt><dd>cameras put behind one authenticated API</dd></div><div><dt>3.51</dt><dd>CGPA, Cyber Security, three Dean&#39;s List awards</dd></div></dl></section>
+<section class="block" id="experience" aria-labelledby="h-experience"><header class="block-head"><h2 id="h-experience" tabindex="-1">Experience</h2></header><ol class="timeline"><li>
+<p class="t-dates">2026 – Present</p>
+<div class="t-body"><h3>Senior IT &amp; Cybersecurity Engineer</h3>
+<p class="t-org">Kings Association <span>Chattogram, Bangladesh</span></p>
+<ul><li>Look after the security and infrastructure of the company&#39;s websites, apps and servers.</li><li>Clean up compromised sites, harden WordPress and Linux servers, and respond when something is attacked.</li><li>Build and ship the company&#39;s web platforms and its Android app (see Builds).</li><li>Review code for security bugs and write fix lists with an abuse scenario and a test for each finding.</li></ul></div></li><li>
+<p class="t-dates">Sep 2025 – Jun 2026</p>
+<div class="t-body"><h3>Assistant Network Support Engineer (Intern)</h3>
+<p class="t-org">LeadAlways Technology <span>Subang Jaya, Malaysia</span></p>
+<ul><li>Handled a live website compromise end to end and wrote the root cause analysis.</li><li>Fixed Microsoft Defender quarantining access-control software with a three-layer policy fix.</li><li>Migrated a facial-recognition access-control system from a cloud VM to an on-premises server.</li><li>Built FastAPI gateways that keep IP cameras off the open network.</li><li>Recovered 132 GB from a failing RAID 1 server; restored ESXi hosts after outages.</li></ul></div></li><li>
+<p class="t-dates">Oct 2023 – May 2024</p>
+<div class="t-body"><h3>IT Support Specialist &amp; Web Developer</h3>
+<p class="t-org">Professional School of Business <span>Bangladesh</span></p>
+<ul><li>First point of contact for staff IT issues: workstations, printers, software and the LAN.</li><li>Triaged connectivity faults, found root causes and escalated with context.</li><li>Designed and built the organisation&#39;s website, then ran it and its hosting: uptime, domains and hosting issues.</li></ul></div></li></ol></section>
+<section class="phase" id="incidents"><header class="phase-head">
+<p class="phase-no"><span class="vh">Checkpoint </span>01</p>
+<div class="phase-intro"><h2 tabindex="-1">Incident Response</h2>
+<p class="kicker">Real attacks on real systems</p>
+<p class="blurb">Production incidents I investigated and fixed. Affected organisations are not named.</p></div></header><div class="items"><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Website compromise: malicious redirect and email harvesting</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span><span class="when">May 2026</span></p></div>
+<figure class="media"><div class="frame"><a class="shot shot-main" href="assets/recreations/rec-rca-timeline.webp" data-cap="Website compromise: malicious redirect and email harvesting" data-rec="Recreated from my notes"><img src="assets/recreations/rec-rca-timeline.webp" alt="Website compromise: malicious redirect and email harvesting (recreated visual)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><span class="rec">Recreated from my notes</span></div></figure><div class="item-text"><p class="summary">A business website showed a blank page. An outdated Elementor plugin (3.34.2) had been used to inject a JavaScript redirect that read an email address from the link, decoded it and sent visitors to an outside domain with it.</p>
+<p class="outcome"><span class="lbl">Outcome</span> Detected and restored on the same business day; about two days of exposure.</p><details class="more"><summary><span>How it went</span></summary><ol><li>Checked the SSL certificate first, then found the injected script in the page source.</li><li>Traced it to the plugin with WP Toolkit&#39;s vulnerability scanner and dated the breach from wp-content file timestamps.</li><li>Updated Elementor to 4.0.8, verified and reinstalled WordPress core files to remove any persistence, then took a verified clean backup.</li><li>Wrote a formal root cause analysis: attack vector, evidence, impact, containment and tiered recommendations (automatic updates, a WAF, daily backups, a security plugin).</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Incident response</li><li>WordPress</li><li>Malicious JS</li><li>RCA</li></ul></div>
+</article><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Microsoft Defender vs. door access control</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<figure class="media"><div class="frame"><a class="shot shot-main" href="assets/recreations/rec-defender-fix.webp" data-cap="Microsoft Defender vs. door access control" data-rec="Recreated from my notes"><img src="assets/recreations/rec-defender-fix.webp" alt="Microsoft Defender vs. door access control (recreated visual)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><span class="rec">Recreated from my notes</span></div></figure><div class="item-text"><p class="summary">Defender kept quarantining legitimate HikCentral plugin DLLs (alarm.c.dll, BeeBase.dll). The management service failed and live facial-recognition door access stopped.</p>
+<p class="outcome"><span class="lbl">Outcome</span> All 8 system test cases passed after the fix.</p><details class="more"><summary><span>How it went</span></summary><ol><li>Fixed it in three layers so it could not come back: PowerShell exclusions for the processes and paths, policy keys written under HKLM, and Group Policy enforcement with gpupdate.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Endpoint security</li><li>Microsoft Defender</li><li>Group Policy</li><li>PowerShell</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">PHP2Shell (CVE-2026-109618) exposure audit</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<div class="item-text"><p class="summary">When PHP2Shell was disclosed, I used public detection scripts and research to check which websites in my care might still be exposed.</p>
+<p class="outcome"><span class="lbl">Outcome</span> Every site checked, exposed ones patched or upgraded through the host.</p><details class="more"><summary><span>How it went</span></summary><ol><li>Ran checks against each site and audited the ones that looked vulnerable.</li><li>Patched what needed patching; where the host locked the PHP version, raised a ticket with the provider to upgrade it.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Vulnerability management</li><li>PHP</li><li>Patching</li></ul></div>
+</article><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Botnet on a freshly provisioned Linux server</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span><span class="when">Nov 2026</span></p></div>
+<figure class="media"><div class="frame"><a class="shot shot-main" href="assets/recreations/rec-xorddos-containment.webp" data-cap="Botnet on a freshly provisioned Linux server" data-rec="Recreated from my notes"><img src="assets/recreations/rec-xorddos-containment.webp" alt="Botnet on a freshly provisioned Linux server (recreated visual)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><span class="rec">Recreated from my notes</span></div></figure><div class="item-text"><p class="summary">A new cloud VPS arrived with root password login on and a root password unchanged since the provider built the image. Automated SSH guessing (about 250 root attempts from 19 addresses) got in and installed the XorDDoS botnet, which after a reboot pushed about 135 GB of DDoS traffic in roughly 14 minutes.</p>
+<p class="outcome"><span class="lbl">Outcome</span> Contained, cleaned and hardened the same day, all 18 services verified, and a decision to rebuild from a clean OS before real users.</p><details class="more"><summary><span>How it went</span></summary><ol><li>Contained it: froze and killed the processes, quarantined the binary, its hidden library copy, the 3-minute cron job and the init scripts in every runlevel, and blocked the control server.</li><li>Found the firewall had been disabled at boot, re-enabled it, and switched SSH to keys only.</li><li>Recorded SHA-256 hashes of the malware, restored the tools it had deleted, removed masked units and checked system binaries with dpkg --verify.</li><li>Rotated every secret on the box as leaked and re-verified each service with the new ones.</li><li>Hardened it: fail2ban with long bans and a repeat-offender jail, internal ports bound to localhost, an egress guard that throttles abnormal outbound traffic, and a tripwire that alerts on changes to cron, systemd, SSH keys, sudoers and new binaries.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Linux IR</li><li>XorDDoS</li><li>SSH hardening</li><li>fail2ban</li><li>Bash</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">Hacked WordPress platform rebuilt on clean code</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span><span class="when">Oct – Nov 2026</span></p></div>
+<div class="item-text"><p class="summary">An inherited WordPress platform had been compromised for months and ran pirated premium plugins.</p>
+<p class="outcome"><span class="lbl">Outcome</span> Live on clean code since 1 Nov 2026; user enumeration returns 404 and XML-RPC 403.</p><details class="more"><summary><span>How it went</span></summary><ol><li>Cleaned the server and moved malicious files and database dumps to a quarantine outside the web root.</li><li>Rebuilt the site on custom code with no pirated or page-builder plugins, and took a backup right before go-live.</li><li>Removed leftover demo and staging copies and their databases.</li><li>Put a Wordfence firewall in front of WordPress, blocked config, backup and log files, stopped scripts running from uploads.</li><li>Added security headers (HSTS included), closed user enumeration through REST and ?author=, turned off XML-RPC, rate-limited login and sign-up.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Malware clean-up</li><li>WordPress hardening</li><li>Wordfence</li><li>wp-cli</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">Hidden web shell in a shop&#39;s hosting account</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span><span class="when">Nov 2026</span></p></div>
+<div class="item-text"><p class="summary">A shared hosting account ran a live WooCommerce shop and 8 other WordPress installs. The host&#39;s scanner had caught older malware but missed an active backdoor.</p>
+<p class="outcome"><span class="lbl">Outcome</span> No backdoors on re-scan, and the shop kept taking orders throughout.</p><details class="more"><summary><span>How it went</span></summary><ol><li>Took a full account backup first, then removed the old malware leftovers.</li><li>Found a hidden web shell triggered by a POST parameter inside a custom plugin that had arrived already infected; removed that site and kept a clean copy.</li><li>Re-scanned everything with stricter Python scanners (core and plugin checksums, pattern and database scans): no other backdoors.</li><li>Deleted unused demo and test sites, removed file-manager plugins, turned off directory listing, and issued new database passwords and WordPress keys for all 9 sites.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Web shell</li><li>Python scanners</li><li>Checksums</li><li>WooCommerce</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">Security code review of a live web application</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span><span class="when">Nov 2026</span></p></div>
+<div class="item-text"><p class="summary">A read-only review of a live PHP application&#39;s code and public site: 24 findings (1 critical, 4 high, 8 medium, 9 low, 2 to coordinate).</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>The critical one: an unauthenticated endpoint returned any user&#39;s contact details and address by ID, confirmed live.</li><li>Others included two stored XSS bugs, access checks missing on paid features, debug output in production, no HTTPS redirect, no login rate limit, sessions surviving a password change, SVG uploads with script and an open redirect.</li><li>Each finding came with its location, an abuse scenario, the fix and a test; I also recorded what was checked and found fine (SQL injection, CSRF, password hashing, reset tokens, uploads, payments).</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Code review</li><li>OWASP</li><li>XSS</li><li>Access control</li></ul></div>
+</article></div></section>
+<section class="phase" id="lab"><header class="phase-head">
+<p class="phase-no"><span class="vh">Checkpoint </span>02</p>
+<div class="phase-intro"><h2 tabindex="-1">Blue Team Lab</h2>
+<p class="kicker">Where I practise detection</p>
+<p class="blurb">My own SOC home lab on my laptop. Hands-on, but a lab, not a production SOC.</p></div></header><div class="items"><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Wazuh SIEM home lab</h3>
+<p class="item-meta"><span class="ev ev-lab">Home lab</span><span class="when">2026</span></p></div>
+<figure class="media"><div class="frame"><a class="shot shot-main" href="assets/recreations/rec-wazuh-overview.webp" data-cap="Overview: agents and alert levels" data-rec="Recreated from my lab notes"><img src="assets/recreations/rec-wazuh-overview.webp" alt="Wazuh SIEM home lab: Overview: agents and alert levels (recreated visual)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><span class="rec">Recreated from my lab notes</span></div><div class="thumbs"><a class="shot shot-thumb" href="assets/recreations/rec-wazuh-bruteforce.webp" data-cap="Brute-force alert drilled down" data-rec="Recreated from my lab notes"><img src="assets/recreations/rec-wazuh-bruteforce.webp" alt="Wazuh SIEM home lab: Brute-force alert drilled down (recreated visual)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><a class="shot shot-thumb" href="assets/recreations/rec-wazuh-active-response.webp" data-cap="Active response blocking the source" data-rec="Recreated from my lab notes"><img src="assets/recreations/rec-wazuh-active-response.webp" alt="Wazuh SIEM home lab: Active response blocking the source (recreated visual)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a></div><figcaption>Overview: agents and alert levels. 3 views, select one to enlarge.</figcaption></figure><div class="item-text"><p class="summary">Wazuh as a central SIEM in a virtualised lab, with Windows and Ubuntu endpoints reporting through Wazuh agents.</p>
+<p class="outcome"><span class="lbl">Outcome</span> A working detection pipeline I can attack and tune myself.</p><details class="more"><summary><span>How it went</span></summary><ol><li>Set up log collection and security monitoring for both endpoints.</li><li>Simulated brute-force logins, suspicious process execution, unauthorised file changes and network scans to test detection.</li><li>Investigated the alerts and event logs they produced.</li><li>Used vulnerability detection to find outdated software with known CVEs.</li><li>Configured active responses that act on suspicious activity automatically.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Wazuh</li><li>SIEM</li><li>Threat detection</li><li>Active response</li><li>Vulnerability detection</li></ul></div>
+</article></div></section>
+<section class="phase" id="iot"><header class="phase-head">
+<p class="phase-no"><span class="vh">Checkpoint </span>03</p>
+<div class="phase-intro"><h2 tabindex="-1">Securing Things That See</h2>
+<p class="kicker">Cameras, gates and doors</p>
+<p class="blurb">Physical security systems are networked computers too. I made them talk through one locked door.</p></div></header><div class="items"><article class="item has-media">
+<div class="item-head"><h3 class="item-title">ANPR camera API with a smaller attack surface</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<figure class="media"><div class="frame"><a class="shot shot-main" href="assets/recreations/rec-anpr-architecture.webp" data-cap="ANPR camera API with a smaller attack surface" data-rec="Recreated from my notes"><img src="assets/recreations/rec-anpr-architecture.webp" alt="ANPR camera API with a smaller attack surface (recreated visual)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><span class="rec">Recreated from my notes</span></div></figure><div class="item-text"><p class="summary">A Python FastAPI backend for Hikvision ANPR cameras over ISAPI: live plate events, allow and block lists, barrier-gate relays, NVR image retrieval and a gallery dashboard.</p>
+<p class="outcome"><span class="lbl">Outcome</span> Browsers never talk to a camera directly.</p><details class="more"><summary><span>How it went</span></summary><ol><li>Commissioned the hardware from scratch: 6 Hikvision ANPR and network cameras, barrier-gate relays, an NVR and an industrial PC, each with its network settings, firmware and credentials set before go-live.</li><li>Routed all camera traffic through one authenticated API, with camera credentials kept server-side.</li><li>Put 6 cameras of 2 types under one access-control plane, with a JSONL audit trail of every gate opening.</li><li>Reverse-engineered undocumented ISAPI endpoints and solved Digest authentication, timezone and XML namespace issues.</li><li>Added deduplication that freed 11.8 MB, then Dockerised it and deployed it to production.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>FastAPI</li><li>API security</li><li>ISAPI</li><li>Docker</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">Dahua camera proxy and IoT hardening</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<div class="item-text"><p class="summary">A FastAPI reverse proxy that handles HTTP Digest authentication server-side, serving MJPEG streams and PTZ, wiper, IR and autofocus controls.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>Audited the camera network&#39;s ports and removed unnecessary external exposure.</li><li>Found the dome camera used a proprietary RainBrush CGI subsystem instead of standard PTZ codes, and worked around firmware that blocked IR commands.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>IoT security</li><li>Reverse proxy</li><li>Dahua CGI</li><li>Docker</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">Facial-recognition access control: cloud to on-premises</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<div class="item-text"><p class="summary">ISP port blocking and an SSL migration had corrupted the face library of a cloud-hosted HikCentral system. I moved it to an on-premises Windows Server.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>Clean install, with Windows Firewall rules for every required service port.</li><li>Re-enrolled the FR cameras, NVR and terminal; rebuilt the face library with two-way NVR sync; set alarm linkage to drive the door relay.</li><li>Deployed Odoo on the same server via WSL2, with scheduled Python scripts syncing attendance into it.</li><li>Monitored the system and security logs, and traced device-to-cloud failures to blocked outbound ports.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Access control</li><li>Windows Server</li><li>Firewall</li><li>Log monitoring</li></ul></div>
+</article></div></section>
+<section class="phase" id="infra"><header class="phase-head">
+<p class="phase-no"><span class="vh">Checkpoint </span>04</p>
+<div class="phase-intro"><h2 tabindex="-1">Infrastructure &amp; Recovery</h2>
+<p class="kicker">Keeping the lights on</p>
+<p class="blurb">Servers, hypervisors, containers and the bad days when they fail.</p></div></header><div class="items"><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Emergency RAID 1 recovery</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<figure class="media"><div class="frame"><a class="shot shot-main" href="assets/recreations/rec-raid-recovery.webp" data-cap="Emergency RAID 1 recovery" data-rec="Recreated from my notes"><img src="assets/recreations/rec-raid-recovery.webp" alt="Emergency RAID 1 recovery (recreated visual)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><span class="rec">Recreated from my notes</span></div></figure><div class="item-text"><p class="summary">An Ubuntu production server with a degraded RAID 1 array was showing filesystem corruption. The data had to come off before the disks died.</p>
+<p class="outcome"><span class="lbl">Outcome</span> 132 GB of production code and configuration recovered and verified.</p><details class="more"><summary><span>How it went</span></summary><ol><li>Booted Ubuntu Live to bypass the damaged filesystem and mounted the degraded arrays by hand.</li><li>Pulled the data with rsync from the NAS side instead of pushing from the failing source, so source instability could not hang or corrupt the transfer.</li><li>Verified the copy on an 8 TB OpenMediaVault NAS.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Linux</li><li>RAID</li><li>rsync</li><li>Disaster recovery</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">VMware ESXi and a cascading power outage</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<div class="item-text"><p class="summary">Ran ESXi 6.7 hosts and isolated VMs. Fixed hypervisor failures (shell-level file replacement, virtual network routing conflicts) and VPN-blocked management access.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>After an unplanned power cut took down several services at once, diagnosed and restored each one without escalation.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>VMware ESXi</li><li>vSphere</li><li>Incident response</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">Credential recovery from a decommissioned platform</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<div class="item-text"><p class="summary">A microservices platform&#39;s server was gone with no backups, and its configuration sat in a private GitLab repository nobody could open in a browser.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>Scripted a GitLab OAuth token exchange and used the Repository Files API from PowerShell to recover the 5 environment files.</li><li>Wrote a full redeployment guide and reference sheet for the CTO.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>GitLab API</li><li>OAuth</li><li>Docker</li><li>Documentation</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">Docker, GPUs and networking</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<div class="item-text"><p class="summary">Docker and Compose across production, staging and development, GitLab pipelines, and GPU servers.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>Cut a Docker build context to 4.07 kB with a proper .dockerignore.</li><li>Restored GPU access on Ubuntu servers by regenerating the NVIDIA CDI config, with Container Toolkit passthrough for Docker.</li><li>Static IP, DHCP, DNS and routing across servers, cameras and IoT, with persistent Netplan config.</li><li>Containerised and documented a Raspberry Pi kiosk server.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Docker</li><li>NVIDIA</li><li>Netplan</li><li>GitLab CI</li></ul></div>
+</article></div></section>
+<section class="phase" id="builds"><header class="phase-head">
+<p class="phase-no"><span class="vh">Checkpoint </span>05</p>
+<div class="phase-intro"><h2 tabindex="-1">Builds</h2>
+<p class="kicker">Things I made and now defend</p>
+<p class="blurb">Websites and apps I build at Kings Association, client software from my internship, and my own open-source work.</p></div></header><div class="items"><article class="item has-media">
+<div class="item-head"><h3 class="item-title">JobersBD: hiring platform</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span><span class="when">Live since Nov 2026</span></p></div>
+<figure class="media has-phone"><div class="frame"><a class="shot shot-main" href="assets/shots/jobersbd-home-desktop.webp" data-cap="JobersBD: hiring platform"><img src="assets/shots/jobersbd-home-desktop.webp" alt="JobersBD: hiring platform (screenshot 1)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><a class="shot shot-phone" href="assets/shots/jobersbd-home-mobile.webp" data-cap="JobersBD: hiring platform on a phone"><img src="assets/shots/jobersbd-home-mobile.webp" alt="JobersBD: hiring platform on a phone (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Phone view on its way</span></a></div><div class="thumbs"><a class="shot shot-thumb" href="assets/shots/jobersbd-pricing-desktop.webp" data-cap="Pricing: plans for both job seekers and companies"><img src="assets/shots/jobersbd-pricing-desktop.webp" alt="JobersBD: hiring platform: Pricing: plans for both job seekers and companies (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><a class="shot shot-thumb" href="assets/shots/jobersbd-promo-desktop.webp" data-cap="Ad-campaign landing page, no WordPress"><img src="assets/shots/jobersbd-promo-desktop.webp" alt="JobersBD: hiring platform: Ad-campaign landing page, no WordPress (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><a class="shot shot-thumb" href="assets/shots/jobersbd-promo-company-desktop.webp" data-cap="Employer landing page"><img src="assets/shots/jobersbd-promo-company-desktop.webp" alt="JobersBD: hiring platform: Employer landing page (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a></div><figcaption>4 views, select one to enlarge.</figcaption></figure><div class="item-text"><p class="summary">A Bangladeshi hiring platform built on &quot;Don&#39;t apply, get found&quot;: job seekers build one rich profile and verified companies search, shortlist and contact them. I rebuilt it as a custom WordPress theme and plugin, with no page builder.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>17-section profile builder with server-side validation; private fields such as national ID never reach recruiters.</li><li>Recruiter accounts with review states, search and filters, shortlists, saved searches and contact requests; phone, email and CV unlock only after the candidate accepts.</li><li>Subscriptions for both sides with an online payment gateway; 6-digit email codes for sign-up, password reset and email change.</li><li>CV autofill from an uploaded PDF or DOCX, phone camera profile photos, staff admin dashboard, and a 44-answer help chat in Bangla, English and Banglish with no AI service.</li><li>Security: firewall, hardening module, rate limits, MIME-checked uploads, private files served by token, and a deploy script that lints every PHP file before it ships.</li><li>QA I set up: layout checks at 3 widths in both languages and live end-to-end tests (27/27 on the full flow).</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>WordPress</li><li>PHP 8.4</li><li>REST API</li><li>Vanilla JS</li><li>Payments</li></ul><p class="links"><a class="btn-link" href="https://jobersbd.com" target="_blank" rel="noopener">Visit the live site<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a></p></div>
+</article><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Bengol Bay: real-goods trading platform</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<figure class="media has-phone"><div class="frame"><a class="shot shot-main" href="assets/shots/bengolbay-home-desktop.webp" data-cap="Bengol Bay: real-goods trading platform"><img src="assets/shots/bengolbay-home-desktop.webp" alt="Bengol Bay: real-goods trading platform (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><a class="shot shot-phone" href="assets/shots/bengolbay-home-mobile.webp" data-cap="Bengol Bay: real-goods trading platform on a phone"><img src="assets/shots/bengolbay-home-mobile.webp" alt="Bengol Bay: real-goods trading platform on a phone (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Phone view on its way</span></a></div></figure><div class="item-text"><p class="summary">A Bangla wholesale trading platform: traders top up a wallet, buy product allocations, trades settle after a set time and traders withdraw. I maintain and extend its custom WordPress plugin (about 13,300 lines of PHP).</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>Settlement scheduled to the second with a 5-minute safety sweep and row locks, so a trade can never pay out twice.</li><li>Telegram alerts for staff, server-side ad-conversion tracking with de-duplication, PDF reports with Bengali text, phone-first trader layout.</li><li>Security: serialised wallet debits, sign-in throttling and audit log, one account per mobile number, KYC and payment proofs stored outside public reach.</li><li>Built a staging copy with a nightly read-only sync from production, backup-before-replace, a guard plugin that blocks all outgoing messages and tracking, and HTTP auth in front.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>WordPress plugin</li><li>PHP</li><li>Wallet &amp; ledger</li><li>Telegram Bot API</li><li>Staging</li></ul><p class="links"><a class="btn-link" href="https://bengolbay.com" target="_blank" rel="noopener">Visit the live site<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a></p></div>
+</article><article class="item has-media">
+<div class="item-head"><h3 class="item-title">LenDen: two-party ledger, web and Android</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<figure class="media has-phone"><div class="frame"><a class="shot shot-main" href="assets/shots/bengolbay-lenden-desktop.webp" data-cap="LenDen: two-party ledger, web and Android"><img src="assets/shots/bengolbay-lenden-desktop.webp" alt="LenDen: two-party ledger, web and Android (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><a class="shot shot-phone" href="assets/shots/bengolbay-lenden-mobile.webp" data-cap="LenDen: two-party ledger, web and Android on a phone"><img src="assets/shots/bengolbay-lenden-mobile.webp" alt="LenDen: two-party ledger, web and Android on a phone (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Phone view on its way</span></a></div></figure><div class="item-text"><p class="summary">A Bangla ledger where a loan only counts when both people agree, plus a private cashbook. A WordPress plugin with a REST API and a single-page app, wrapped as an Android app.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>Agreed transactions cannot be edited, not even by admins, because they belong to the two parties.</li><li>Bangla admin panel, a limited Manager role, and opt-in Web Push that works with the app closed.</li><li>Android app as a Trusted Web Activity with Digital Asset Links, a store mode that follows Google Play billing rules, and in-app account deletion.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>REST API</li><li>PWA</li><li>Android TWA</li><li>Web Push</li></ul><p class="links"><a class="btn-link" href="https://app.bengolbay.com" target="_blank" rel="noopener">Visit the live site<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a></p></div>
+</article><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Fruits Zone: online fruit shop</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span><span class="when">Launched Nov 2026</span></p></div>
+<figure class="media has-phone"><div class="frame"><a class="shot shot-main" href="assets/shots/fruitszone-home-desktop.webp" data-cap="Fruits Zone: online fruit shop"><img src="assets/shots/fruitszone-home-desktop.webp" alt="Fruits Zone: online fruit shop (screenshot 1)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><a class="shot shot-phone" href="assets/shots/fruitszone-home-mobile.webp" data-cap="Fruits Zone: online fruit shop on a phone"><img src="assets/shots/fruitszone-home-mobile.webp" alt="Fruits Zone: online fruit shop on a phone (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Phone view on its way</span></a></div><div class="thumbs"><a class="shot shot-thumb" href="assets/shots/fruitszone-product-desktop.webp" data-cap="Product page with weight picker"><img src="assets/shots/fruitszone-product-desktop.webp" alt="Fruits Zone: online fruit shop: Product page with weight picker (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a></div><figcaption>2 views, select one to enlarge.</figcaption></figure><div class="item-text"><p class="summary">A live WooCommerce shop with real orders and running ads. After cleaning the hosting account, I rebuilt it on a custom theme and launched it without touching the live database.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>The launch script had check, apply and undo steps, rehearsed twice against a live snapshot.</li><li>Phone-first staff dashboards for the owner and sales team: orders, call attempts, couriers, returns, stock and reports, with every route permission-checked on the server.</li><li>Telegram alerts with risk flags for new orders, delivery charge by weight, mobile-wallet advance payments and a blocked-number list.</li><li>QA: all 257 sitemap URLs verified and 23 page types checked on phone, tablet and desktop.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>WooCommerce</li><li>Custom theme</li><li>Docker dev</li><li>Telegram Bot API</li></ul><p class="links"><a class="btn-link" href="https://fruitszone.com" target="_blank" rel="noopener">Visit the live site<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a></p></div>
+</article><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Live classroom server for a tutoring platform</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<figure class="media has-phone"><div class="frame"><a class="shot shot-main" href="assets/shots/mashtermoshai-home-desktop.webp" data-cap="Live classroom server for a tutoring platform"><img src="assets/shots/mashtermoshai-home-desktop.webp" alt="Live classroom server for a tutoring platform (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><a class="shot shot-phone" href="assets/shots/mashtermoshai-home-mobile.webp" data-cap="Live classroom server for a tutoring platform on a phone"><img src="assets/shots/mashtermoshai-home-mobile.webp" alt="Live classroom server for a tutoring platform on a phone (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Phone view on its way</span></a></div></figure><div class="item-text"><p class="summary">A self-hosted video classroom for Mashter Moshai, a home-tutor marketplace (the main website is built by other developers). BigBlueButton 3.0 on Ubuntu with a TURN server.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>Rebranded it throughout so no third-party name shows, with a script that re-applies after every upgrade.</li><li>Enforced the owner&#39;s &quot;no recording, no downloads&quot; rule on the server at three layers; capped camera bitrate for mobile data; 60 users per room.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>BigBlueButton</li><li>Ubuntu</li><li>coturn</li><li>Docker</li></ul><p class="links"><a class="btn-link" href="https://mashtermoshai.com" target="_blank" rel="noopener">Visit the live site<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a></p></div>
+</article><article class="item has-media">
+<div class="item-head"><h3 class="item-title">MCQ Checker: answer sheets marked from phone photos</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<figure class="media has-phone"><div class="frame"><a class="shot shot-main" href="assets/shots/mcqchecker-home-desktop.webp" data-cap="MCQ Checker: answer sheets marked from phone photos"><img src="assets/shots/mcqchecker-home-desktop.webp" alt="MCQ Checker: answer sheets marked from phone photos (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><a class="shot shot-phone" href="assets/shots/mcqchecker-home-mobile.webp" data-cap="MCQ Checker: answer sheets marked from phone photos on a phone"><img src="assets/shots/mcqchecker-home-mobile.webp" alt="MCQ Checker: answer sheets marked from phone photos on a phone (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Phone view on its way</span></a></div></figure><div class="item-text"><p class="summary">Teachers in Bangladesh photograph students&#39; OMR sheets and get a results table back, without an OMR machine. Classic computer vision, no AI and no GPU.</p>
+<p class="outcome"><span class="lbl">Outcome</span> 99.9%+ accuracy on synthetic test photos.</p><details class="more"><summary><span>How it went</span></summary><ol><li>Reads bubbles, roll numbers and Bangla set codes, handles rotated photos and flags blank, double or uncertain marks.</li><li>Builds a sheet template from a photo of a blank sheet, reading printed labels with Tesseract (Bangla and English); printable sheets carry a QR code that catches uploads to the wrong exam.</li><li>Web app with answer keys per set, bulk upload, tap-to-correct, scoring rules, Excel and CSV export, Google sign-in, installable as a PWA.</li><li>Server security: hashed passwords, secure cookies, photos deleted after 30 days, firewall fixed to survive reboots, HSTS and security headers, forged real-IP headers neutralised.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Python</li><li>OpenCV</li><li>FastAPI</li><li>Next.js</li><li>PostgreSQL</li><li>Redis</li></ul><p class="links"><a class="btn-link" href="https://mcqchecker.com" target="_blank" rel="noopener">Visit the live site<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a></p></div>
+</article><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Virtual Notch for KDE Plasma 6</h3>
+<p class="item-meta"><span class="ev ev-personal">Personal project</span></p></div>
+<figure class="media"><div class="frame"><a class="shot shot-main" href="assets/shots/notch-demo.gif" data-cap="Virtual Notch for KDE Plasma 6"><img src="assets/shots/notch-demo.gif" alt="Virtual Notch for KDE Plasma 6 (screenshot)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a></div></figure><div class="item-text"><p class="summary">A MacBook-style notch for KDE Plasma 6 on Wayland: weather, a microphone-in-use indicator, now playing and a stats card. Clicks pass through it and it slides away when the mouse comes near.</p>
+<ul class="tags" aria-label="Tools and topics"><li>QML</li><li>KDE Plasma</li><li>PipeWire</li><li>Open source</li></ul><p class="links"><a class="btn-link" href="https://github.com/wnibraj/plasma-virtual-notch" target="_blank" rel="noopener">Source on GitHub<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a></p></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">Client software (internship)</h3>
+<p class="item-meta"><span class="ev ev-prod">Production</span></p></div>
+<div class="item-text"><p class="summary">Work for LeadAlways&#39; clients, who are not named here.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>Banking document management system (PHP/MySQL): a Solar Financing change request, MySQL indexes that fixed page timeouts, and 445,000+ duplicate records found.</li><li>Membership and examination system: membership types, overseas rate fixes, DuitNow QR payments and a grading bug caused by duplicate element IDs.</li><li>Nextcloud desktop client white-labelled and built from C++ source into a Windows installer.</li><li>Hospital Windows desktop application: bug fixes and new features.</li><li>Real-time kiosk attendance display: a staff scan pushes the person&#39;s card to the lobby screen over WebSockets.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>C++ build</li></ul></div>
+</article></div></section>
+<section class="phase" id="academic"><header class="phase-head">
+<p class="phase-no"><span class="vh">Checkpoint </span>06</p>
+<div class="phase-intro"><h2 tabindex="-1">Academic Security Work</h2>
+<p class="kicker">Taylor&#39;s University</p>
+<p class="blurb">University projects: analysis, design and controlled testing.</p></div></header><div class="items"><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Forensic analysis of the HAFNIUM Exchange breach (2021)</h3>
+<p class="item-meta"><span class="ev ev-acad">Academic</span></p></div>
+<figure class="media"><div class="frame"><a class="shot shot-main" href="assets/recreations/rec-hafnium-chain.webp" data-cap="Forensic analysis of the HAFNIUM Exchange breach (2021)" data-rec="Recreated from my notes"><img src="assets/recreations/rec-hafnium-chain.webp" alt="Forensic analysis of the HAFNIUM Exchange breach (2021) (recreated visual)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><span class="rec">Recreated from my notes</span></div></figure><div class="item-text"><p class="summary">Reconstructed the attack chain: SSRF authentication bypass (CVE-2021-26855), insecure deserialisation (CVE-2021-26857), CVE-2021-26858 and CVE-2021-27065, web shells in C:\inetpub\wwwroot, credential dumping and lateral movement.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>Analysed the IOCs and proposed zero-trust countermeasures: micro-segmentation, privileged access workstations and EWS monitoring.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Digital forensics</li><li>APT</li><li>IOCs</li><li>Zero trust</li></ul></div>
+</article><article class="item has-media">
+<div class="item-head"><h3 class="item-title">Secure network design and penetration test (team lead)</h3>
+<p class="item-meta"><span class="ev ev-acad">Academic</span></p></div>
+<figure class="media"><div class="frame"><a class="shot shot-main" href="assets/recreations/rec-pentest-nmap.webp" data-cap="Secure network design and penetration test (team lead)" data-rec="Recreated from my notes"><img src="assets/recreations/rec-pentest-nmap.webp" alt="Secure network design and penetration test (team lead) (recreated visual)" loading="lazy" decoding="async"><span class="shot-missing" aria-hidden="true">Image on its way</span></a><span class="rec">Recreated from my notes</span></div></figure><div class="item-text"><p class="summary">Led a team that redesigned a Linux network into hardened trust zones, then attacked it from Kali with Nmap, Metasploit and manual privilege escalation and lateral movement attempts.</p>
+<details class="more"><summary><span>How it went</span></summary><ol><li>Wrote the report with CVSS-style severity ratings and a fix for each finding.</li></ol></details><ul class="tags" aria-label="Tools and topics"><li>Penetration testing</li><li>Kali Linux</li><li>Nmap</li><li>Metasploit</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">Ransomware threat analysis and IR plan for aviation</h3>
+<p class="item-meta"><span class="ev ev-acad">Academic</span></p></div>
+<div class="item-text"><p class="summary">How ransomware spreads across airport IT and OT, its impact on confidentiality, integrity and availability, and an incident response playbook: detection triggers, escalation, isolation, backup validation and forensic records.</p>
+<ul class="tags" aria-label="Tools and topics"><li>Incident response</li><li>OT security</li><li>Playbooks</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">DDoS attack analysis and defence strategy</h3>
+<p class="item-meta"><span class="ev ev-acad">Academic</span></p></div>
+<div class="item-text"><p class="summary">Case studies of GitHub&#39;s 2018 Memcached amplification attack (1.35 Tbps), AWS and Rappler, with a layered defence: rate limiting, ingress filtering, honeypots, IDS and scrubbing escalation.</p>
+<ul class="tags" aria-label="Tools and topics"><li>Network security</li><li>DDoS</li><li>IDS</li></ul></div>
+</article><article class="item">
+<div class="item-head"><h3 class="item-title">Smart transportation IoT security</h3>
+<p class="item-meta"><span class="ev ev-acad">Academic</span></p></div>
+<div class="item-text"><p class="summary">Attack surfaces and privacy risks in connected roadside and vehicle devices, with segmentation, device authentication, encryption and anomaly detection as countermeasures.</p>
+<ul class="tags" aria-label="Tools and topics"><li>IoT security</li><li>Threat modelling</li></ul></div>
+</article></div></section>
+<section class="block" id="skills" aria-labelledby="h-skills"><header class="block-head"><h2 id="h-skills" tabindex="-1">Skills</h2></header><div class="skills"><div class="skill-group"><h3>Security operations</h3>
+<ul><li>Incident response</li><li>Root cause analysis</li><li>Wazuh SIEM (lab)</li><li>Log analysis</li><li>IOC analysis</li><li>Vulnerability management</li></ul></div><div class="skill-group"><h3>Endpoint &amp; web</h3>
+<ul><li>Microsoft Defender</li><li>Group Policy</li><li>PowerShell</li><li>WordPress hardening</li><li>Malware clean-up</li><li>Wordfence</li></ul></div><div class="skill-group"><h3>Network</h3>
+<ul><li>TCP/IP</li><li>DNS / DHCP</li><li>Routing</li><li>VPN</li><li>Firewall rules</li><li>Port auditing</li><li>Wireshark</li><li>Nmap</li></ul></div><div class="skill-group"><h3>Systems</h3>
+<ul><li>Linux (Ubuntu, Kali)</li><li>Windows Server</li><li>VMware ESXi</li><li>Docker / Compose</li><li>RAID &amp; recovery</li><li>WSL2</li></ul></div><div class="skill-group"><h3>Build</h3>
+<ul><li>Python &amp; FastAPI (used)</li><li>PHP / MySQL</li><li>JavaScript</li><li>WordPress</li><li>Bash (used)</li><li>REST APIs</li></ul></div><div class="skill-group"><h3>Know the concepts</h3>
+<ul><li>SOAR</li><li>EDR platforms</li><li>PAM</li><li>DAM</li><li>WAF</li></ul><p class="note">Purpose and SOC workflow; no production administration.</p></div></div></section>
+<section class="block" id="certifications" aria-labelledby="h-certs"><header class="block-head"><h2 id="h-certs" tabindex="-1">Certifications</h2></header><ul class="certs"><li><span class="c-name">Networking Devices and Initial Configuration</span><span class="c-issuer">Cisco Networking Academy</span><span class="c-year">2025</span></li><li><span class="c-name">AWS Cloud Practitioner Essentials</span><span class="c-issuer">Amazon Web Services</span><span class="c-year">2021</span></li><li><span class="c-name">Basic Python for Analytics Professional</span><span class="c-issuer">CADS AI</span><span class="c-year">2025</span></li><li><span class="c-name">AI Literacy for All</span><span class="c-issuer">Digital Education Council</span><span class="c-year">2026</span></li><li><span class="c-name">Java Foundations</span><span class="c-issuer">Oracle</span><span class="c-year">2021</span></li><li><span class="c-name">Lightning Experience Reports and Dashboard Specialist</span><span class="c-issuer">Salesforce</span><span class="c-year">2021</span></li></ul></section>
+<section class="block" id="education" aria-labelledby="h-edu"><header class="block-head"><h2 id="h-edu" tabindex="-1">Education</h2></header><ol class="edu"><li><p class="t-dates">Sep 2026</p><div class="t-body"><h3>Bachelor of Computer Science (Hons)</h3>
+<p class="t-org">Taylor&#39;s University, Malaysia</p><p>Cyber Security specialisation (Work Based Learning), Data Science extension. CGPA 3.51. Dean&#39;s List: Mar 2022, Sep 2024, Feb 2025. Dual award with the University of the West of England, Bristol.</p>
+<p class="lbl">Selected modules</p><ul class="modules"><li>Computer Crime and Digital Evidence (A)</li><li>Professional Practices and Information Security (A)</li><li>Wireless Networks and Security (A-)</li><li>Computer Networks (A-)</li><li>Computer Intrusion Detection (B+)</li><li>Data Mining (A)</li></ul></div></li><li><p class="t-dates">Jul 2019</p><div class="t-body"><h3>Higher Secondary Certificate (Science)</h3>
+<p class="t-org">Chattogram Cantonment Public College</p><p>GPA 4.42 / 5</p>
+</div></li><li><p class="t-dates">May 2017</p><div class="t-body"><h3>Secondary School Certificate (Science)</h3>
+<p class="t-org">Chattogram Cantonment Public College</p><p>GPA 4.77 / 5</p>
+</div></li></ol></section>
+<section class="block" id="more" aria-labelledby="h-more"><header class="block-head"><h2 id="h-more" tabindex="-1">Also</h2></header><div class="extras"><div><h3>Languages</h3><ul><li>English (professional, IELTS 7.0)</li><li>Bengali (native)</li><li>Hindi / Urdu (conversational)</li><li>Spanish (beginner)</li><li>Chinese (beginner)</li></ul></div>
+<div><h3>Outside work</h3><ul><li>Publicity Chair, IEEE Taylor&#39;s (Oct 2021 – Jul 2022)</li><li>Volunteer, Taylor&#39;s convocation programmes</li><li>Founder, Light of Happiness (2018 – 2021)</li><li>Vice President, CCPC Photography Society (2017 – 2019)</li><li>Duke of Edinburgh&#39;s International Award, Bronze (2017)</li></ul></div></div></section>
+<section class="block" id="recommendations" aria-labelledby="h-rec"><header class="block-head"><h2 id="h-rec" tabindex="-1">In their words</h2></header><div class="quotes"><figure class="quote"><blockquote><p>He has advanced technical skills in security and communicates with clarity and confidence, always backing his insights with feasible, well-thought-out solutions. Wahid took responsibility for a critical project under his previous company, ensuring all hardware performed as intended and responding immediately when issues arose. He thrives in high-pressure environments and requires minimal supervision while delivering reliable results.</p></blockquote>
+<figcaption><span class="q-name">Dr. Muhamad Farhin bin Harun</span><span class="q-title">Computer Science Lecturer, Taylor&#39;s University (internship supervisor)</span></figcaption></figure><figure class="quote"><blockquote><p>He created an excellent website for our organization with great attention to detail and patience. He patiently sat with us and heard all the requirements during our meetings. Nibraj was very professional, and we had the pleasure of working with him throughout the entire process.</p></blockquote>
+<figcaption><span class="q-name">Mohammad Nabayeel Azim Chowdhury</span><span class="q-title">Managed Wahid directly (LinkedIn recommendation, 2024)</span></figcaption></figure></div></section>
+<section class="finish" id="contact" aria-labelledby="h-contact"><h2 id="h-contact" tabindex="-1">Contact</h2><div class="contact">
+<p class="avail">Open to cybersecurity and SOC roles. Comfortable with 24/7 roster shifts.</p>
+<p class="mail"><a href="mailto:wnibraj@gmail.com">wnibraj@gmail.com</a></p>
+<ul class="contact-list">
+<li><span class="lbl">Phone</span> <a href="tel:+8801756850504">+8801756850504</a></li>
+<li><span class="lbl">LinkedIn</span> <a class="" href="https://www.linkedin.com/in/wahid-hasan-nibraj/" target="_blank" rel="noopener">linkedin.com/in/wahid-hasan-nibraj<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a></li><li><span class="lbl">GitHub</span> <a class="" href="https://github.com/wnibraj" target="_blank" rel="noopener">github.com/wnibraj<svg class="ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5h6v6M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></a></li>
+<li><span class="lbl">Based in</span> Chattogram, Bangladesh</li>
+</ul></div></section>
+<!--prerender:end-->
+  </main>
+  <footer class="site-foot">
+    <p>Built by hand: plain HTML, CSS and JavaScript, no trackers. Visuals marked as recreated are redrawn from notes, not captured from live systems.</p>
+    <p><a href="#top">Back to the top</a></p>
+  </footer>
+</div>
+
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <div class="lb-stage" id="lb-stage"><img id="lb-img" alt=""></div>
+  <div class="lb-bar">
+    <p class="lb-cap"><span id="lb-cap"></span><span class="rec" id="lb-rec" hidden></span></p>
+    <div class="lb-nav">
+      <button type="button" id="lb-prev" aria-label="Previous image">Prev</button>
+      <span id="lb-count" aria-live="polite"></span>
+      <button type="button" id="lb-next" aria-label="Next image">Next</button>
+      <button type="button" id="lb-close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

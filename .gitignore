@@ -1,0 +1,5 @@
+research/
+BRIEF.md
+.playwright-mcp/
+node_modules/
+*.log
